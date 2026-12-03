@@ -75,8 +75,8 @@ proxies:
   - {name: ⚡ b2n.ir/v2ray-configs | 358, server: 104.18.152.219, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.ignitelimit.com}}, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 392, server: 13.215.49.89, port: 443, type: ss, cipher: aes-256-cfb, password: amazonskr05, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 397, server: laptop.samesung.tr, port: 16400, type: vless, tls: true, uuid: bd9eb9a5-af0e-4780-8bf6-95d3e85edafd, host: www.dynu.com, path: /, skip-cert-verify: false, tfo: false}
-  - {name: ⚡ b2n.ir/v2ray-configs | 411, server: 167.88.63.44, port: 5001, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC, tfo: false}
-  - {name: ⚡ b2n.ir/v2ray-configs | 411 2, server: 38.121.43.71, port: 5004, type: ss, cipher: aes-256-gcm, password: g5MeD6Ft3CWlJId, tfo: false}
+  - {name: ⚡ b2n.ir/v2ray-configs | 411, server: 38.121.43.71, port: 5004, type: ss, cipher: aes-256-gcm, password: g5MeD6Ft3CWlJId, tfo: false}
+  - {name: ⚡ b2n.ir/v2ray-configs | 411 2, server: 167.88.63.44, port: 5001, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 439, server: mel12.yukiss.eu.org, port: 18818, type: trojan, password: 8a03bc28-2a33-42c4-be59-30464dbb9954, skip-cert-verify: false, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 448, server: 104.18.152.159, port: 443, type: trojan, password: humanity, sni: www.ignitelimit.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.ignitelimit.com}}, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 450, server: 38.91.107.16, port: 5001, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC, tfo: false}
