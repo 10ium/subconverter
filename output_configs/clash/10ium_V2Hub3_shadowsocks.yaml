@@ -290,8 +290,8 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 216.105.168.114-19125 | 8.68ms, server: 216.105.168.114, port: 19125, type: ss, cipher: aes-128-gcm, password: 1dc24320614fa89698a03ee84bec0f697, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.105.168.115-19126 | 8.67ms, server: 216.105.168.115, port: 19126, type: ss, cipher: aes-128-gcm, password: 65B3y18/e0Ya8jGT1qzKAZ2Wv3dRScUX7, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.105.168.118-19129 | 8.35ms, server: 216.105.168.118, port: 19129, type: ss, cipher: aes-128-gcm, password: 65B3y18/e0Ya8jGT1qzKAZ2Wv3dRScUX7, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 216.105.168.18-443 | 8.43ms, server: 216.105.168.18, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: bQZl7HDxSabr1FurTYQHFU, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 216.105.168.18-443 | 8.43ms 2, server: 216.105.168.18, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: hCCWOcIsK5wrFz4OX70rWf, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 216.105.168.18-443 | 8.43ms, server: 216.105.168.18, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: hCCWOcIsK5wrFz4OX70rWf, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 216.105.168.18-443 | 8.43ms 2, server: 216.105.168.18, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: bQZl7HDxSabr1FurTYQHFU, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.105.169.234-16998 | 62.81ms, server: 216.105.169.234, port: 16998, type: ss, cipher: aes-128-gcm, password: bMSAwbm1I9ETsLY0VAIiphepPVNrrxf67, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.172.144.199-40643 | 140.9ms, server: 216.172.144.199, port: 40643, type: ss, cipher: chacha20-ietf-poly1305, password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.244.76.140-16955 | 33.08ms, server: 216.244.76.140, port: 16955, type: ss, cipher: aes-128-gcm, password: 8e6fa9ef8cedecb929898eecf3dea85f7, tfo: false}
