@@ -60,8 +60,8 @@ proxies:
   - {name: ⚡ b2n.ir/v2ray-configs | 287, server: 167.88.63.79, port: 8119, type: ss, cipher: aes-256-gcm, password: cdBIDV42DCwnfIN, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 290, server: 14.29.124.168, port: 25247, type: ss, cipher: aes-128-cfb, password: QazEdcTgb159@$*, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 297, server: 51.158.206.26, port: 23576, type: vless, tls: true, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, tfo: false}
-  - {name: ⚡ b2n.ir/v2ray-configs | 357, server: 134.195.198.95, port: 8091, type: ss, cipher: aes-256-gcm, password: PCnnH6SQSnfoS27, tfo: false}
-  - {name: ⚡ b2n.ir/v2ray-configs | 357 2, server: 38.68.135.19, port: 7001, type: ss, cipher: aes-256-gcm, password: RexnBgU7EV5ADxG, tfo: false}
+  - {name: ⚡ b2n.ir/v2ray-configs | 357, server: 38.68.135.19, port: 7001, type: ss, cipher: aes-256-gcm, password: RexnBgU7EV5ADxG, tfo: false}
+  - {name: ⚡ b2n.ir/v2ray-configs | 357 2, server: 134.195.198.95, port: 8091, type: ss, cipher: aes-256-gcm, password: PCnnH6SQSnfoS27, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 364, server: 95.164.33.62, port: 443, type: trojan, password: 0b1371aa-649d-41dc-9126-338c87936500, sni: sourceforge.net, skip-cert-verify: false, network: ws, ws-opts: {path: /websocket, headers: {Host: sourceforge.net}}, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 466, server: jp2.sanfen001.pics, port: 443, type: trojan, password: 8800c518-e68a-4441-a45c-cd67855784c8, sni: jp1.sanfen001.pics, skip-cert-verify: false, tfo: false}
   - {name: ⚡ b2n.ir/v2ray-configs | 475, server: de1.0a0.uk, port: 443, type: vless, tls: true, uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87, servername: www.apple.com, host: www.apple.com, flow: xtls-rprx-vision, reality-opts: {public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM, short-id: d7f53772804d2cd0}, client-fingerprint: random, skip-cert-verify: false, tfo: false}
