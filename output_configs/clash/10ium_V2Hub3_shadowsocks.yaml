@@ -7,18 +7,19 @@ proxies:
   - {name: AR🇦🇷 | 89.40.166.9-19999 | 174.6ms, server: 89.40.166.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7, tfo: false}
   - {name: AR🇦🇷 | 89.40.166.9-19999 | 176.95ms, server: 89.40.166.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: AT🇦🇹 | 152.53.1.57-8388 | 127.95ms, server: 152.53.1.57, port: 8388, type: ss, cipher: chacha20-ietf-poly1305, password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tfo: false}
+  - {name: AT🇦🇹 | 152.53.1.57-8388 | 138.25ms, server: 152.53.1.57, port: 8388, type: ss, cipher: chacha20-ietf-poly1305, password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tfo: false}
   - {name: AT🇦🇹 | 154.47.19.33-19999 | 130.25ms, server: 154.47.19.33, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: AT🇦🇹 | 154.47.19.38-19999 | 131.88ms, server: 154.47.19.38, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: AT🇦🇹 | 154.47.19.43-19999 | 128.74ms, server: 154.47.19.43, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: AT🇦🇹 | 154.47.19.45-19999 | 126.24ms, server: 154.47.19.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: AT🇦🇹 | 95.177.87.58-19999 | 131.48ms, server: 95.177.87.58, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: BE🇧🇪 | 82.152.192.9-19999 | 112.95ms, server: 82.152.192.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: BR🇧🇷 | 103.14.27.77-19999 | 144.63ms, server: 103.14.27.77, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: BR🇧🇷 | 151.245.115.18-19999 | 144.33ms, server: 151.245.115.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CH🇨🇭 | 146.70.26.156-1080 | 136.67ms, server: 146.70.26.156, port: 1080, type: ss, cipher: chacha20-ietf-poly1305, password: XF0klw7870vXn3uQIxe19Q, tfo: false}
   - {name: CH🇨🇭 | 149.50.214.2-19999 | 127.63ms, server: 149.50.214.2, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CH🇨🇭 | 149.50.214.4-19999 | 124.25ms, server: 149.50.214.4, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CH🇨🇭 | 149.50.214.5-19999 | 128.76ms, server: 149.50.214.5, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: CH🇨🇭 | 178.94.213.9-19999 | 124.55ms, server: 178.94.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CH🇨🇭 | 178.94.213.9-19999 | 125.99ms, server: 178.94.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CH🇨🇭 | 186.190.215.60-19999 | 137.54ms, server: 186.190.215.60, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CH🇨🇭 | 208.69.78.133-443 | 137.32ms, server: 208.69.78.133, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: ncIkubmoDGslAA, tfo: false}
@@ -39,7 +40,7 @@ proxies:
   - {name: CL🇨🇱 | 207.210.103.9-19999 | 141.79ms, server: 207.210.103.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CZ🇨🇿 | 152.233.16.130-19999 | 131.2ms, server: 152.233.16.130, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: CZ🇨🇿 | 152.233.16.130-19999 | 131.46ms, server: 152.233.16.130, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: EE🇪🇪 | 5.253.176.70-19999 | 149.24ms, server: 5.253.176.70, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: EE🇪🇪 | 158.173.197.9-19999 | 121.4ms, server: 158.173.197.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: EG🇪🇬 | 87.83.235.9-19999 | 122.79ms, server: 87.83.235.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: FI🇫🇮 | 107.149.35.18-19999 | 135.08ms, server: 107.149.35.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: FI🇫🇮 | 157.180.117.29-51011 | 142.45ms, server: 157.180.117.29, port: 51011, type: ss, cipher: chacha20-ietf-poly1305, password: cpqkj1pkVyxhl_OrkfBbsZktsRAz5qfU, tfo: false}
@@ -51,14 +52,10 @@ proxies:
   - {name: HR🇭🇷 | 82.47.142.9-19999 | 124.95ms, server: 82.47.142.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: HR🇭🇷 | 82.47.142.9-19999 | 133.09ms, server: 82.47.142.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: IE🇮🇪 | 3.250.10.240-443 | 112.08ms, server: 3.250.10.240, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: mb6KeGSEgVq/rwEX4CtjrWELOepdsgBojZyWwQ+P+hM=, tfo: false}
-  - {name: IE🇮🇪 | 3.250.41.2-443 | 125.94ms, server: 3.250.41.2, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA=, tfo: false}
   - {name: IE🇮🇪 | 3.250.78.235-443 | 118.54ms, server: 3.250.78.235, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4=, tfo: false}
   - {name: IL🇮🇱 | 169.150.248.97-19999 | 152.87ms, server: 169.150.248.97, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: IL🇮🇱 | 79.176.255.18-19999 | 146.45ms, server: 79.176.255.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: IR🇮🇷 | 5.160.110.59-8080 | 215.99ms, server: 5.160.110.59, port: 8080, type: ss, cipher: 2022-blake3-aes-128-gcm, password: gXqk6/19VX5/wJYYbnV20Q==, tfo: false}
   - {name: IR🇮🇷 | 77.104.95.189-25706 | 198.95ms, server: 77.104.95.189, port: 25706, type: ss, cipher: chacha20-ietf-poly1305, password: 014c9835327a57e7ef28da10a20e5dee, tfo: false}
-  - {name: IR🇮🇷 | 81.12.35.246-8080 | 194.12ms, server: 81.12.35.246, port: 8080, type: ss, cipher: 2022-blake3-aes-128-gcm, password: Dig9t4E8rdydV1374b3Euw==, tfo: false}
-  - {name: IR🇮🇷 | 85.133.230.12-8080 | 195.55ms, server: 85.133.230.12, port: 8080, type: ss, cipher: 2022-blake3-aes-128-gcm, password: 2h2sVz3hkzbMykbD9hduOA==, tfo: false}
   - {name: IR🇮🇷 | net.soft98ver2.com-301 | 232.67ms, server: net.soft98ver2.com, port: 301, type: ss, cipher: chacha20-ietf-poly1305, password: W4W6T7Th-x0ivl06YkxYVBr6bTLsItVC, tfo: false}
   - {name: IR🇮🇷 | netherlandemg.zeromusix.top-6464 | 343.65ms, server: netherlandemg.zeromusix.top, port: 6464, type: ss, cipher: chacha20-ietf-poly1305, password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM, tfo: false}
   - {name: IR🇮🇷 | octpus.qavmuk.ir-2095 | 476.09ms, server: octpus.qavmuk.ir, port: 2095, type: ss, cipher: chacha20-ietf-poly1305, password: LkFB-WS-ZaPAyDMglBseUrdSo4exDUZB, tfo: false}
@@ -73,27 +70,25 @@ proxies:
   - {name: IT🇮🇹 | 202.50.253.90-19999 | 136.28ms, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: IT🇮🇹 | 202.50.253.99-19999 | 126.47ms, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: IT🇮🇹 | 57.131.21.102-8080 | 125.86ms, server: 57.131.21.102, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 8e4c3isovw8pjng4, tfo: false}
-  - {name: IT🇮🇹 | 57.131.4.13-8080 | 122.57ms, server: 57.131.4.13, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: mx81glqbtlwuhcjo, tfo: false}
   - {name: IT🇮🇹 | 81.22.36.18-19999 | 129.79ms, server: 81.22.36.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: LT🇱🇹 | 195.238.126.20-9001 | 148.16ms, server: 195.238.126.20, port: 9001, type: ss, cipher: aes-256-cfb, password: UkXRsXvR6buDMG2Y, tfo: false}
-  - {name: LT🇱🇹 | 195.238.126.20-9012 | 140.97ms, server: 195.238.126.20, port: 9012, type: ss, cipher: aes-256-cfb, password: xaupMUvhptwxdDUg, tfo: false}
   - {name: LT🇱🇹 | 195.238.126.20-9068 | 146.5ms, server: 195.238.126.20, port: 9068, type: ss, cipher: aes-256-cfb, password: mwgRg9hRq3b4Qnwb, tfo: false}
-  - {name: LT🇱🇹 | 195.238.126.20-9078 | 149.48ms, server: 195.238.126.20, port: 9078, type: ss, cipher: aes-256-cfb, password: JCJpbRbQZNw9XFZG, tfo: false}
   - {name: LT🇱🇹 | 87.86.208.9-19999 | 117.11ms, server: 87.86.208.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: LV🇱🇻 | 185.135.86.175-9033 | 141.21ms, server: 185.135.86.175, port: 9033, type: ss, cipher: aes-256-cfb, password: UTJA57ypk2XKQpnm, tfo: false}
   - {name: LV🇱🇻 | 87.82.206.18-19999 | 123.67ms, server: 87.82.206.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: MD🇲🇩 | 158.173.196.73-19999 | 120.67ms, server: 158.173.196.73, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: NO🇳🇴 | 82.40.51.18-19999 | 134.93ms, server: 82.40.51.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: MD🇲🇩 | 158.173.196.73-19999 | 122.28ms, server: 158.173.196.73, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: RELAY🚩 | mf-panel-etke3.mf-c709uy.workers.dev-443 | 83.43ms, server: mf-panel-etke3.mf-c709uy.workers.dev, port: 443, type: ss, cipher: aes-128-gcm, password: 005b52c5-a12c-4a06-88d4-6413156a73ae, tfo: false}
   - {name: RO🇷🇴 | 149.102.239.195-19999 | 146.07ms, server: 149.102.239.195, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: SE🇸🇪 | 45.159.13.18-19999 | 137.2ms, server: 45.159.13.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: SE🇸🇪 | 45.159.13.9-19999 | 135.91ms, server: 45.159.13.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: SE🇸🇪 | 46.246.97.245-2340 | 140.84ms, server: 46.246.97.245, port: 2340, type: ss, cipher: chacha20-ietf-poly1305, password: kBFk3Fpg6kxkjxi5RHSsRk, tfo: false}
   - {name: TM🇹🇲 | 212.60.154.9-19999 | 123.91ms, server: 212.60.154.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: TR🇹🇷 | 168.222.66.9-19999 | 150.93ms, server: 168.222.66.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7, tfo: false}
   - {name: TR🇹🇷 | trtn.fusetea.ir-4050 | 624.45ms, server: trtn.fusetea.ir, port: 4050, type: ss, cipher: chacha20-ietf-poly1305, password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA, tfo: false}
+  - {name: ZA🇿🇦 | 102.37.156.224-443 | 239.71ms, server: 102.37.156.224, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: aduB9HGxQHjA2SBMRjkHX6, tfo: false}
   - {name: ZA🇿🇦 | 20.164.209.198-443 | 244.29ms, server: 20.164.209.198, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: IdBspBchqpInOZFK, tfo: false}
   - {name: 🇦🇺 AU🇦🇺 | 158.173.18.209-19999 | 183.42ms, server: 158.173.18.209, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇨🇦 CA🇨🇦 | 134.195.198.163-443 | 43.33ms, server: 134.195.198.163, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: PmCqK98WqhSC, tfo: false}
+  - {name: 🇨🇦 CA🇨🇦 | 178.93.212.207-19999 | 32.76ms, server: 178.93.212.207, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇨🇦 CA🇨🇦 | 51.222.12.127-445 | 44.89ms, server: 51.222.12.127, port: 445, type: ss, cipher: aes-256-gcm, password: zDNVedRFPQexG9v, tfo: false}
   - {name: 🇨🇦 CA🇨🇦 | 51.222.200.165-5000 | 38.16ms, server: 51.222.200.165, port: 5000, type: ss, cipher: aes-256-gcm, password: Y6R9pAtvxxzmGC, tfo: false}
   - {name: 🇨🇦 CA🇨🇦 | 54.39.96.233-8080 | 29.54ms, server: 54.39.96.233, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: gpw3chbi1bquce0s, tfo: false}
@@ -104,15 +99,13 @@ proxies:
   - {name: 🇩🇪 DE🇩🇪 | 151.242.31.153-19999 | 115.5ms, server: 151.242.31.153, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 151.242.31.171-19999 | 124.95ms, server: 151.242.31.171, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 151.242.31.189-19999 | 128.03ms, server: 151.242.31.189, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇩🇪 DE🇩🇪 | 151.242.31.99-19999 | 116.92ms, server: 151.242.31.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 172.104.159.28-443 | 125.23ms, server: 172.104.159.28, port: 443, type: ss, cipher: xchacha20-ietf-poly1305, password: 7zb5zt5xm9mm8t4v, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 185.176.204.18-19999 | 114.65ms, server: 185.176.204.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 185.176.204.18-19999 | 118.29ms, server: 185.176.204.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 185.176.204.18-19999 | 120.95ms, server: 185.176.204.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇩🇪 DE🇩🇪 | 185.176.204.18-19999 | 126.86ms, server: 185.176.204.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 217.216.242.9-19999 | 130.39ms, server: 217.216.242.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇩🇪 DE🇩🇪 | 217.216.243.9-19999 | 116.87ms, server: 217.216.243.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 31.77.10.59-58965 | 126.02ms, server: 31.77.10.59, port: 58965, type: ss, cipher: chacha20-ietf-poly1305, password: DPpk3OhbcFpFOpTnKnlGsi5kWH7BJTDv, tfo: false}
+  - {name: 🇩🇪 DE🇩🇪 | 46.225.191.218-12882 | 129.13ms, server: 46.225.191.218, port: 12882, type: ss, cipher: 2022-blake3-aes-256-gcm, password: qW+G4wka0ZxOhds+udOVjLs2YBOjpNYbEZF86dnsFfc=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 51.38.127.93-8080 | 122.42ms, server: 51.38.127.93, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 2bys77ppnat6w2yg, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 57.129.113.16-8388 | 137.56ms, server: 57.129.113.16, port: 8388, type: ss, cipher: chacha20-ietf-poly1305, password: NcAXc0UZI6yQJE1p8QmOv8, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 64.204.147.162-19999 | 116.98ms, server: 64.204.147.162, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -123,11 +116,13 @@ proxies:
   - {name: 🇩🇪 DE🇩🇪 | 64.204.147.9-19999 | 122.71ms, server: 64.204.147.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 64.204.147.99-19999 | 125.78ms, server: 64.204.147.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 79.127.141.103-19999 | 122.01ms, server: 79.127.141.103, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇩🇪 DE🇩🇪 | 91.238.180.132-18611 | 116.81ms, server: 91.238.180.132, port: 18611, type: ss, cipher: chacha20-ietf-poly1305, password: LXHyLxtiJzJWG9DmVMwAbT, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 91.238.180.133-19926 | 118.51ms, server: 91.238.180.133, port: 19926, type: ss, cipher: chacha20-ietf-poly1305, password: ywVh2Bzd3OLZPt1VhhzopV, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | 94.130.148.115-1202 | 126.66ms, server: 94.130.148.115, port: 1202, type: ss, cipher: chacha20-ietf-poly1305, password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | de-smart.rehan-iogsar.ir-4680 | 470.64ms, server: de-smart.rehan-iogsar.ir, port: 4680, type: ss, cipher: 2022-blake3-aes-128-gcm, password: 1JvlmtT4v8y1yGczDtT6Ww==, tfo: false}
   - {name: 🇩🇪 DE🇩🇪 | mojigr.fusetea.ir-1202 | 346.78ms, server: mojigr.fusetea.ir, port: 1202, type: ss, cipher: chacha20-ietf-poly1305, password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV, tfo: false}
   - {name: 🇪🇸 ES🇪🇸 | 108.181.121.170-443 | 135.56ms, server: 108.181.121.170, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qItG8SueYQcP, tfo: false}
+  - {name: 🇪🇸 ES🇪🇸 | 108.181.121.170-443 | 139.44ms, server: 108.181.121.170, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qItG8SueYQcP, tfo: false}
   - {name: 🇪🇸 ES🇪🇸 | 5.188.181.201-9001 | 109.16ms, server: 5.188.181.201, port: 9001, type: ss, cipher: aes-256-cfb, password: UkXRsXvR6buDMG2Y, tfo: false}
   - {name: 🇪🇸 ES🇪🇸 | 80.174.120.18-19999 | 131.84ms, server: 80.174.120.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇪🇸 ES🇪🇸 | 93.177.115.18-19999 | 121.97ms, server: 93.177.115.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -142,12 +137,16 @@ proxies:
   - {name: 🇫🇷 FR🇫🇷 | 172.99.189.142-19999 | 119.3ms, server: 172.99.189.142, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇫🇷 FR🇫🇷 | 172.99.189.142-19999 | 127.4ms, server: 172.99.189.142, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇫🇷 FR🇫🇷 | 178.92.58.27-19999 | 111.58ms, server: 178.92.58.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇫🇷 FR🇫🇷 | 178.92.58.36-19999 | 108.82ms, server: 178.92.58.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇫🇷 FR🇫🇷 | 23.162.152.245-443 | 118.05ms, server: 23.162.152.245, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: ySGkGhr2sKHV, tfo: false}
+  - {name: 🇫🇷 FR🇫🇷 | 23.162.152.245-443 | 118.5ms, server: 23.162.152.245, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: ySGkGhr2sKHV7, tfo: false}
   - {name: 🇫🇷 FR🇫🇷 | 38.109.228.53-19999 | 109.27ms, server: 38.109.228.53, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇫🇷 FR🇫🇷 | 51.77.144.182-8080 | 135.47ms, server: 51.77.144.182, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: x19py0a8ipglqkbe, tfo: false}
   - {name: 🇫🇷 FR🇫🇷 | 51.77.144.182-8080 | 135.94ms, server: 51.77.144.182, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: mfhq1kdsuyy55inq, tfo: false}
   - {name: 🇫🇷 FR🇫🇷 | 54.36.174.134-443 | 139.87ms, server: 54.36.174.134, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: 8zw5j9h, tfo: false}
+  - {name: 🇫🇷 FR🇫🇷 | 79.137.99.183-19999 | 109.78ms, server: 79.137.99.183, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇫🇷 FR🇫🇷 | 91.239.208.204-17477 | 112.12ms, server: 91.239.208.204, port: 17477, type: ss, cipher: chacha20-ietf-poly1305, password: hzxQofNAcTk2xo2drzxpIE, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.178-443 | 105.53ms, server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks7, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 141.98.101.178-443 | 112.98ms, server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.178-443 | 113.63ms, server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.178-443 | 114.17ms, server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.178-443 | 114.56ms, server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
@@ -155,30 +154,29 @@ proxies:
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.179-443 | 106.21ms, server: 141.98.101.179, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks7, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.179-443 | 117.06ms, server: 141.98.101.179, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.181-443 | 109.8ms, server: 141.98.101.181, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 141.98.101.181-443 | 114.57ms, server: 141.98.101.181, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks7, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.181-443 | 116.14ms, server: 141.98.101.181, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.182-443 | 107.81ms, server: 141.98.101.182, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 141.98.101.182-443 | 108.84ms, server: 141.98.101.182, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks7, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 141.98.101.182-443 | 110.23ms, server: 141.98.101.182, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 149.7.16.122-19999 | 103.38ms, server: 149.7.16.122, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 149.7.16.202-19999 | 107.37ms, server: 149.7.16.202, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 149.7.16.30-19999 | 99.63ms, server: 149.7.16.30, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 149.7.16.86-19999 | 100.82ms, server: 149.7.16.86, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 172.99.190.13-19999 | 113.78ms, server: 172.99.190.13, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 198.244.167.206-8388 | 109.03ms, server: 198.244.167.206, port: 8388, type: ss, cipher: chacha20-ietf-poly1305, password: zRZNBszYyWo5, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 198.244.201.129-19999 | 104.51ms, server: 198.244.201.129, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 198.244.202.215-19999 | 116.08ms, server: 198.244.202.215, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 198.244.201.129-19999 | 109.67ms, server: 198.244.201.129, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 198.244.202.215-19999 | 116.69ms, server: 198.244.202.215, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 54.37.240.40-8080 | 100.57ms, server: 54.37.240.40, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 8nrpt2il04ptci2j, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 57.129.138.142-8080 | 101.91ms, server: 57.129.138.142, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 3trhawxytex6gj93, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 82.110.60.9-19999 | 131.01ms, server: 82.110.60.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.110.60.9-19999 | 132.54ms, server: 82.110.60.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.153.233.54-19999 | 122.75ms, server: 82.153.233.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.153.233.63-19999 | 122.06ms, server: 82.153.233.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.153.62.136-19999 | 120.41ms, server: 82.153.62.136, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 82.153.62.163-19999 | 125.76ms, server: 82.153.62.163, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.153.62.18-19999 | 122.04ms, server: 82.153.62.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.153.62.81-19999 | 121.16ms, server: 82.153.62.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.156-8080 | 114.42ms, server: 82.38.31.156, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.157-8080 | 118.07ms, server: 82.38.31.157, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.157-8080 | 122.23ms, server: 82.38.31.157, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.157-8080 | 125.89ms, server: 82.38.31.157, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.162-443 | 116.61ms, server: 82.38.31.162, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.176-8080 | 122.92ms, server: 82.38.31.176, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
@@ -186,9 +184,9 @@ proxies:
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.179-8080 | 123.49ms, server: 82.38.31.179, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.180-8080 | 120.61ms, server: 82.38.31.180, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.182-8080 | 127.71ms, server: 82.38.31.182, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.182-8080 | 127.86ms, server: 82.38.31.182, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.183-8080 | 123.88ms, server: 82.38.31.183, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.184-8080 | 119.55ms, server: 82.38.31.184, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.185-8080 | 133.54ms, server: 82.38.31.185, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.186-8080 | 115.25ms, server: 82.38.31.186, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.187-8080 | 121.07ms, server: 82.38.31.187, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.189-8080 | 122.94ms, server: 82.38.31.189, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
@@ -207,18 +205,20 @@ proxies:
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.204-8080 | 131.42ms, server: 82.38.31.204, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.205-8080 | 114.23ms, server: 82.38.31.205, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.205-8080 | 129.9ms, server: 82.38.31.205, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.206-8080 | 112.38ms, server: 82.38.31.206, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.207-8080 | 119.53ms, server: 82.38.31.207, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.208-8080 | 115.98ms, server: 82.38.31.208, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.210-8080 | 127.81ms, server: 82.38.31.210, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.211-8080 | 128.48ms, server: 82.38.31.211, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
-  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.212-8080 | 123.83ms, server: 82.38.31.212, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.213-8080 | 126.08ms, server: 82.38.31.213, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.213-8080 | 127.43ms, server: 82.38.31.213, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.214-8080 | 118.93ms, server: 82.38.31.214, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.215-8080 | 126.83ms, server: 82.38.31.215, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.217-8080 | 126.63ms, server: 82.38.31.217, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.218-8080 | 122.5ms, server: 82.38.31.218, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.219-8080 | 125.27ms, server: 82.38.31.219, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.220-8080 | 121.26ms, server: 82.38.31.220, port: 8080, type: ss, cipher: chacha20-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: 🇬🇧 GB🇬🇧 | 82.38.31.220-8080 | 124.52ms, server: 82.38.31.220, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.35-8080 | 120.13ms, server: 82.38.31.35, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.35-8080 | 126.66ms, server: 82.38.31.35, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.46-8080 | 118.12ms, server: 82.38.31.46, port: 8080, type: ss, cipher: chacha20-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
@@ -228,12 +228,12 @@ proxies:
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.61-8080 | 122.3ms, server: 82.38.31.61, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | 82.38.31.62-8080 | 112.41ms, server: 82.38.31.62, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇬🇧 GB🇬🇧 | azjnac1.uksouth.cloudapp.azure.com-443 | 128.47ms, server: azjnac1.uksouth.cloudapp.azure.com, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: b2EJuconC460KllN, tfo: false}
-  - {name: 🇭🇰 HK🇭🇰 | 103.149.182.79-8388 | 184.79ms, server: 103.149.182.79, port: 8388, type: ss, cipher: chacha20-ietf, password: asd123456, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 163.8.44.18-19999 | 156.26ms, server: 163.8.44.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 47.74.9.21-5555 | 142.78ms, server: 47.74.9.21, port: 5555, type: ss, cipher: aes-256-gcm, password: !<str> 123456, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 8.209.236.164-5555 | 140ms, server: 8.209.236.164, port: 5555, type: ss, cipher: aes-256-gcm, password: !<str> 123456, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 8.211.128.146-5555 | 134.51ms, server: 8.211.128.146, port: 5555, type: ss, cipher: aes-256-gcm, password: !<str> 123456, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 8.216.15.55-5555 | 140.42ms, server: 8.216.15.55, port: 5555, type: ss, cipher: aes-256-gcm, password: !<str> 123456, tfo: false}
+  - {name: 🇯🇵 JP🇯🇵 | 8.216.18.173-5555 | 137.68ms, server: 8.216.18.173, port: 5555, type: ss, cipher: aes-256-gcm, password: !<str> 123456, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 8.216.8.185-5555 | 138.32ms, server: 8.216.8.185, port: 5555, type: ss, cipher: aes-256-gcm, password: !<str> 123456, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | 84.247.155.196-80 | 149.08ms, server: 84.247.155.196, port: 80, type: ss, cipher: aes-256-gcm, password: 3eOFeNssde7PYYMv, tfo: false}
   - {name: 🇯🇵 JP🇯🇵 | jp.sth-outline.giize.com-1081 | 186.76ms, server: jp.sth-outline.giize.com, port: 1081, type: ss, cipher: chacha20-ietf-poly1305, password: l687GgWVkR2hOKCmp799zA, tfo: false}
@@ -241,22 +241,24 @@ proxies:
   - {name: 🇲🇾 MY🇲🇾 | 47.254.200.156-443 | 202.01ms, server: 47.254.200.156, port: 443, type: ss, cipher: aes-256-cfb, password: amazonskr05, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 108.181.124.226-443 | 107.47ms, server: 108.181.124.226, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: 6daLqV3AjUb3, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 136.244.100.113-443 | 108.71ms, server: 136.244.100.113, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: yODLXVLz2FWNTFeSSng3Fm, tfo: false}
+  - {name: 🇳🇱 NL🇳🇱 | 147.90.31.18-19999 | 115.24ms, server: 147.90.31.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.147-8080 | 119.63ms, server: 193.29.139.147, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.168-8080 | 123.09ms, server: 193.29.139.168, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: QCXDxuDlTTMD7jtgHUjIoj, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.168-8080 | 123.69ms, server: 193.29.139.168, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: QCXDxuDlTTMD7jtgHUjIoj, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.212-8080 | 122.43ms, server: 193.29.139.212, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: QCXDxuDlTTMD7jtgHUjIoj, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.223-8080 | 121.11ms, server: 193.29.139.223, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.234-8080 | 127.29ms, server: 193.29.139.234, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: 4a2rfixophdjffa8KVA4Aa, tfo: false}
+  - {name: 🇳🇱 NL🇳🇱 | 193.29.139.235-443 | 115.02ms, server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.235-443 | 118.95ms, server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 193.29.139.235-443 | 124.66ms, server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 217.217.212.27-19999 | 113.04ms, server: 217.217.212.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇳🇱 NL🇳🇱 | 217.217.212.36-19999 | 115.01ms, server: 217.217.212.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 217.217.212.36-19999 | 117.79ms, server: 217.217.212.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 217.217.212.45-19999 | 115.42ms, server: 217.217.212.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 217.217.212.9-19999 | 116.84ms, server: 217.217.212.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 5.45.69.160-41212 | 108.47ms, server: 5.45.69.160, port: 41212, type: ss, cipher: chacha20-ietf-poly1305, password: 2uxw8eyeklmSjAqgGOdg4z, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 5.8.34.93-8444 | 103.59ms, server: 5.8.34.93, port: 8444, type: ss, cipher: 2022-blake3-aes-256-gcm, password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 89.222.112.197-19999 | 122.07ms, server: 89.222.112.197, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇳🇱 NL🇳🇱 | 89.222.112.199-19999 | 110.12ms, server: 89.222.112.199, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 89.222.112.211-19999 | 109.77ms, server: 89.222.112.211, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 95.155.131.135-19999 | 125.01ms, server: 95.155.131.135, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇳🇱 NL🇳🇱 | 95.155.131.153-19999 | 116.72ms, server: 95.155.131.153, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -281,16 +283,16 @@ proxies:
   - {name: 🇺🇦 UA🇺🇦 | 178.94.237.9-19999 | 145.29ms, server: 178.94.237.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇦 UA🇺🇦 | 185.164.175.81-19999 | 131.68ms, server: 185.164.175.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇦 UA🇺🇦 | 185.164.175.81-19999 | 133.52ms, server: 185.164.175.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 135.148.42.13-8388 | 34.32ms, server: 135.148.42.13, port: 8388, type: ss, cipher: aes-256-gcm, password: itzvpn@321, tfo: false}
+  - {name: 🇺🇦 UA🇺🇦 | 188.191.111.19-19999 | 113.55ms, server: 188.191.111.19, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 135.148.42.13-8388 | 38.58ms, server: 135.148.42.13, port: 8388, type: ss, cipher: aes-256-gcm, password: itzvpn@321, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 137.184.89.151-19999 | 39.73ms, server: 137.184.89.151, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 139.64.165.116-19999 | 25.08ms, server: 139.64.165.116, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 140.150.199.18-19999 | 16.92ms, server: 140.150.199.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 140.150.199.34-19999 | 19.6ms, server: 140.150.199.34, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 140.150.199.42-19999 | 23.02ms, server: 140.150.199.42, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 142.202.48.12-19999 | 36.3ms, server: 142.202.48.12, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 142.202.48.52-19999 | 38.15ms, server: 142.202.48.52, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 142.202.49.107-19999 | 41.06ms, server: 142.202.49.107, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 142.202.49.108-19999 | 42.34ms, server: 142.202.49.108, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 142.214.215.218-19999 | 20.5ms, server: 142.214.215.218, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 143.246.138.249-25680 | 31.34ms, server: 143.246.138.249, port: 25680, type: ss, cipher: chacha20-ietf-poly1305, password: cpqkj1pkVyxhl_OrkfBbsZktsRAz5qfU, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 148.72.132.153-19999 | 15.06ms, server: 148.72.132.153, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -312,8 +314,8 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 167.88.61.163-19999 | 52.67ms, server: 167.88.61.163, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 167.88.62.69-19999 | 21.35ms, server: 167.88.62.69, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 167.88.63.74-19999 | 32.31ms, server: 167.88.63.74, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 169.197.140.247-19999 | 46.1ms, server: 169.197.140.247, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 169.197.141.104-19999 | 28.5ms, server: 169.197.141.104, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 169.197.141.141-19999 | 36.73ms, server: 169.197.141.141, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 169.197.141.160-19999 | 32.2ms, server: 169.197.141.160, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 169.197.141.183-19999 | 34.29ms, server: 169.197.141.183, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 169.197.141.53-19999 | 42.32ms, server: 169.197.141.53, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -326,14 +328,13 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 172.111.38.157-19999 | 39.02ms, server: 172.111.38.157, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 172.111.38.69-19999 | 41.55ms, server: 172.111.38.69, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 172.111.38.72-19999 | 30.61ms, server: 172.111.38.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 172.111.38.93-19999 | 47.64ms, server: 172.111.38.93, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 173.232.182.162-19999 | 16.96ms, server: 173.232.182.162, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 173.232.182.90-19999 | 16.55ms, server: 173.232.182.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 173.244.56.6-443 | 46.34ms, server: 173.244.56.6, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 173.244.56.6-443 | 46.83ms, server: 173.244.56.6, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 173.244.56.9-443 | 40.68ms, server: 173.244.56.9, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 173.244.56.9-443 | 49.49ms, server: 173.244.56.9, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 173.244.56.9-443 | 52.83ms, server: 173.244.56.9, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks7, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 173.249.164.45-19999 | 25.78ms, server: 173.249.164.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 176.116.32.18-19999 | 48.29ms, server: 176.116.32.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 176.116.35.18-19999 | 70.67ms, server: 176.116.35.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 176.116.35.9-19999 | 58.13ms, server: 176.116.35.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 185.215.132.18-19999 | 28.68ms, server: 185.215.132.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -344,6 +345,7 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 185.230.230.18-19999 | 45.18ms, server: 185.230.230.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 193.151.160.18-19999 | 46.21ms, server: 193.151.160.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 193.151.160.9-19999 | 43.93ms, server: 193.151.160.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 193.151.160.9-19999 | 46.74ms, server: 193.151.160.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 193.151.163.18-19999 | 43.93ms, server: 193.151.163.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 193.151.163.9-19999 | 39.93ms, server: 193.151.163.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 198.46.171.187-23331 | 26.08ms, server: 198.46.171.187, port: 23331, type: ss, cipher: chacha20-ietf-poly1305, password: A6034C4106C14A54EBB79A3F9B843297, tfo: false}
@@ -361,6 +363,7 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 216.106.182.134-19999 | 45.79ms, server: 216.106.182.134, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.106.182.139-19999 | 42.44ms, server: 216.106.182.139, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.106.182.85-19999 | 42.42ms, server: 216.106.182.85, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 216.106.183.189-19999 | 37.26ms, server: 216.106.183.189, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=7, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.106.183.189-19999 | 42.54ms, server: 216.106.183.189, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.106.183.96-19999 | 39.59ms, server: 216.106.183.96, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 216.122.186.9-19999 | 33.13ms, server: 216.122.186.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -376,6 +379,8 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 23.82.138.28-19999 | 46.03ms, server: 23.82.138.28, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 37.120.147.10-19999 | 42.33ms, server: 37.120.147.10, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.107.226.111-19999 | 36.24ms, server: 38.107.226.111, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 38.107.226.140-19999 | 39.55ms, server: 38.107.226.140, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 38.107.226.37-19999 | 33.53ms, server: 38.107.226.37, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.107.226.39-19999 | 39.56ms, server: 38.107.226.39, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.107.226.88-19999 | 36.46ms, server: 38.107.226.88, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.114.121.2-19999 | 18.79ms, server: 38.114.121.2, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -392,16 +397,14 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 38.68.134.239-19999 | 26.52ms, server: 38.68.134.239, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.68.134.29-19999 | 25.18ms, server: 38.68.134.29, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.68.134.94-19999 | 16.6ms, server: 38.68.134.94, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 38.83.113.86-19999 | 26.6ms, server: 38.83.113.86, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.91.100.114-19999 | 39.64ms, server: 38.91.100.114, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 38.91.100.39-19999 | 28.47ms, server: 38.91.100.39, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.91.101.220-19999 | 39.9ms, server: 38.91.101.220, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 38.91.107.57-19999 | 43.33ms, server: 38.91.107.57, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 40.160.86.43-8388 | 38.38ms, server: 40.160.86.43, port: 8388, type: ss, cipher: aes-256-gcm, password: itzvpn@321, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 40.27.216.27-19999 | 46.13ms, server: 40.27.216.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 40.27.216.54-19999 | 45.06ms, server: 40.27.216.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 40.27.216.63-19999 | 47.23ms, server: 40.27.216.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 40.27.216.63-19999 | 49.83ms, server: 40.27.216.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 40.27.216.81-19999 | 45.41ms, server: 40.27.216.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 40.27.216.9-19999 | 50.02ms, server: 40.27.216.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 45.129.133.9-19999 | 48.17ms, server: 45.129.133.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 45.86.51.18-19999 | 34.53ms, server: 45.86.51.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -409,11 +412,11 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 66.163.122.94-19999 | 28.93ms, server: 66.163.122.94, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 66.163.122.95-19999 | 36.54ms, server: 66.163.122.95, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 66.163.123.120-19999 | 34.67ms, server: 66.163.123.120, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 66.163.123.123-19999 | 36.86ms, server: 66.163.123.123, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 66.163.123.39-19999 | 36.19ms, server: 66.163.123.39, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 66.163.123.48-19999 | 26.06ms, server: 66.163.123.48, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 66.163.125.167-19999 | 46.35ms, server: 66.163.125.167, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 67.220.67.32-19999 | 32.99ms, server: 67.220.67.32, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 67.220.67.58-19999 | 21.16ms, server: 67.220.67.58, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 🇺🇸 US🇺🇸 | 67.220.71.53-19999 | 19.32ms, server: 67.220.71.53, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 67.220.73.211-19999 | 25.13ms, server: 67.220.73.211, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 67.220.73.247-443 | 24.4ms, server: 67.220.73.247, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: DGjtV63aPW3E, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 67.220.73.27-19999 | 26.98ms, server: 67.220.73.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
@@ -421,7 +424,6 @@ proxies:
   - {name: 🇺🇸 US🇺🇸 | 67.220.85.149-19999 | 42.31ms, server: 67.220.85.149, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 67.220.85.198-19999 | 43.07ms, server: 67.220.85.198, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 67.220.85.45-19999 | 26.07ms, server: 67.220.85.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: 🇺🇸 US🇺🇸 | 68.233.42.146-19999 | 32.17ms, server: 68.233.42.146, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 76.9.109.72-19999 | 24.75ms, server: 76.9.109.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 76.9.109.9-19999 | 26.14ms, server: 76.9.109.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: 🇺🇸 US🇺🇸 | 79.127.248.80-19999 | 41.44ms, server: 79.127.248.80, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
