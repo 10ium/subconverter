@@ -1,1 +1,6 @@
-No nodes were found!
+proxies:
+  - {name: "🇩🇪 Germany | [*CIDR]", server: 176.108.241.8, port: 443, type: vless, tls: true, uuid: ffc16d26-db72-4e22-a578-1fa1054d8032, servername: huge.hexgram.ru, alpn: [http%2F1.1], network: ws, ws-path: /api/v1/stream/live, ws-headers: {Host: huge.hexgram.ru}, skip-cert-verify: false, tfo: false}
+  - {name: "🇩🇪 Germany | [*CIDR] 2", server: 176.108.241.8, port: 443, type: vless, tls: true, uuid: ffc16d26-db72-4e22-a578-1fa1054d8032, servername: huge.hexgram.ru, alpn: [http%2F1.1], network: ws, ws-path: /api/v1/stream/live, ws-headers: {Host: huge.hexgram.ru}, skip-cert-verify: false, tfo: false}
+  - {name: "🇩🇪 Germany | [*CIDR] 3", server: 176.108.241.8, port: 443, type: vless, tls: true, uuid: ffc16d26-db72-4e22-a578-1fa1054d8032, servername: huge.hexgram.ru, alpn: [http%2F1.1], network: ws, ws-path: /api/v1/stream/live, ws-headers: {Host: huge.hexgram.ru}, skip-cert-verify: false, tfo: false}
+  - {name: "🇩🇪 Germany | [*CIDR] 4", server: 176.108.241.8, port: 443, type: vless, tls: true, uuid: ffc16d26-db72-4e22-a578-1fa1054d8032, servername: huge.hexgram.ru, alpn: [http%2F1.1], network: ws, ws-path: /api/v1/stream/live, ws-headers: {Host: huge.hexgram.ru}, skip-cert-verify: false, tfo: false}
+  - {name: "🇩🇪 Germany | [*CIDR] 5", server: 176.108.241.8, port: 443, type: vless, tls: true, uuid: ffc16d26-db72-4e22-a578-1fa1054d8032, servername: huge.hexgram.ru, alpn: [http%2F1.1], network: ws, ws-path: /api/v1/stream/live, ws-headers: {Host: huge.hexgram.ru}, skip-cert-verify: false, tfo: false}
