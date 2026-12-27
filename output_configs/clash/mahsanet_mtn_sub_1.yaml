@@ -1,30 +1,29 @@
 proxies:
   - {name: 04 | NetFreedom0, server: 43.156.36.253, port: 443, type: trojan, password: WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0, sni: 43.156.36.253, skip-cert-verify: false, tfo: false}
-  - {name: 12@oneclickvpnkeys, server: "[2001:bc8:32d7:17b::14]", port: 22000, type: hysteria2, ports: 22000, password: dongtaiwang.com, sni: www.microsoft.com, skip-cert-verify: false, tfo: false}
-  - {name: 82.38.31.208:8080, server: 82.38.31.208, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: 15@oneclickvpnkeys, server: "[2001:bc8:32d7:17b::10]", port: 22000, type: hysteria2, ports: 22000, password: dongtaiwang.com, sni: www.microsoft.com, skip-cert-verify: false, tfo: false}
   - {name: 8@oneclickvpnkeys, server: 216.106.187.170, port: 443, type: vless, tls: true, uuid: 03fcc618-b93d-6796-6aed-8a38c975d581, servername: kuruish.org, host: kuruish.org, skip-cert-verify: false, tfo: false}
-  - {name: "@BaleNet_robot| تست رایگان از ربات🤖", server: 140.150.199.42, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "@FarazV2ray", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, tfo: false}
-  - {name: "@FarazV2ray 2", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, tfo: false}
-  - {name: "@FreakConfig", server: 82.38.31.46, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
-  - {name: "@MTproxy22_v2ray", server: 108.181.121.170, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qItG8SueYQcP, tfo: false}
-  - {name: "@MTproxy22_v2ray 2", server: 38.121.43.231, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "@flyv2ray", server: 89.222.112.206, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "@flyv2ray 2", server: 23.154.136.233, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: 96@oneclickvpnkeys, server: 129.225.181.46, port: 8443, type: hysteria2, ports: 8443, password: oracle_hy2_pass_2026, sni: bing.com, skip-cert-verify: false, tfo: false}
+  - {name: "@Artemisvpn1", server: 82.38.31.217, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: "@BaleNet_robot| تست رایگان از ربات🤖", server: 79.127.184.101, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "@F1lterbreakerbot-7 | 🇨🇭", server: 79.127.184.104, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "@FarazV2ray", server: 82.38.31.46, port: 8080, type: ss, cipher: chacha20-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, tfo: false}
+  - {name: "@MTproxy22_v2ray", server: 67.220.71.53, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "@MTproxy22_v2ray 2", server: 38.22.17.129, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "@MTproxy22_v2ray 3", server: 172.111.36.105, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "@MigMigVPNSHOP", server: 186.190.215.171, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "@Shh_Proxy-New⁷", server: 178.105.180.142, port: 4443, type: vmess, uuid: b99e21ea-def6-4645-ae5b-a304f906f32b, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, tfo: false}
+  - {name: "@VIPV2rayNGNP5", server: 108.181.121.170, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qItG8SueYQcP, tfo: false}
   - {name: "@ghand_sheken", server: 67.220.73.178, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "@ghand_sheken 2", server: 149.40.57.134, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "@prrofile_purple (تلگرام)", server: 216.106.178.233, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "@prrofile_purple (تلگرام) 2", server: 3.79.185.165, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tfo: false}
-  - {name: "@prrofile_purple (تلگرام) 3", server: 3.68.94.180, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tfo: false}
-  - {name: "@v2raybaaz ³", server: 82.38.31.203, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)", server: 216.106.178.79, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: "Channel : @Daily_Config", server: 172.111.36.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "Channel : @proxy_kafee", server: 178.105.180.142, port: 4443, type: vmess, uuid: b99e21ea-def6-4645-ae5b-a304f906f32b, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, tfo: false}
-  - {name: US_1_@proxy_kafee, server: 162.251.61.46, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, tfo: false}
-  - {name: YFZ 846 @Outline_Vpn, server: 179.253.160.51, port: 8443, type: vless, tls: true, uuid: 5cddd303-5908-4838-b90f-edc5044ff969, servername: nl20.zelviroi.org, host: nl20.zelviroi.org, flow: xtls-rprx-vision, reality-opts: {public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE, short-id: d81829213f791f06}, client-fingerprint: random, skip-cert-verify: false, tfo: false}
-  - {name: "[", server: 82.38.31.208, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, tfo: false}
-  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy", server: 216.152.149.173, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 2", server: 67.219.151.70, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 3", server: 142.202.49.108, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
-  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 4", server: 162.251.61.46, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, tfo: false}
-  - {name: کانال تلگرامی ما 𝙫𝟮𝙧𝙖𝙮𝙉𝙂_𝙈𝙖𝙩𝙨𝙪𝙧𝙞@, server: 38.107.226.194, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "Channel : @Daily_Configs", server: 216.106.182.139, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "Channel : @Daily_Configs 2", server: aws12-4383.ir-learn.com, port: 443, type: vless, tls: true, uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c, servername: aws12-4383.ir-learn.com, alpn: [http%2F1.1], network: ws, ws-path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39, ws-headers: {Host: aws12-4383.ir-learn.com}, skip-cert-verify: false, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy", server: 67.220.67.58, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 2", server: 142.202.49.108, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 3", server: 67.219.151.70, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: "سرور رایگان و پرسرعت: v2rayvpno@", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 38.91.107.49, tfo: false}
+  - {name: یکماهه 60 تومن|@BaleNet_robot💎, server: 216.106.178.234, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: یکماهه 60 تومن|@BaleNet_robot💎 2, server: 67.220.95.38, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: ✅@vmessprotocol, server: 66.163.122.94, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
+  - {name: ✅@vmessprotocol 2, server: 167.17.69.231, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tfo: false}
   - {name: ❄2@oneclickvpnkeys, server: 172.239.237.61, port: 47751, type: hysteria2, ports: 47751, password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU, obfs: salamander, obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY, sni: api.push.apple.com, skip-cert-verify: false, tfo: false}
